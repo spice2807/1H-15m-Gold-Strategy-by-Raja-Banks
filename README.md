@@ -38,13 +38,13 @@ I coded Raja Banks' "1-hour confirmation, 15-minute entry" gold strategy and bac
 | V4 | Fixed 3R | 796 | 26.5% | **+25.8R** | 1.04 | 53.9R | 19 |
 | V5 | Trail the previous 15m low, no target | 832 | 33.5% | **+38.5R** | 1.12 | 20.6R | 14 |
 
-XAUUSD, M15, 2021-01-01 → 2026-11-01, MT5 "Every tick based on real ticks", 1R = fixed risk per trade.
+XAUUSD, M15, 2021-01-01 → 2026-11-01, MT5 "1 minute OHLC", 1R = fixed risk per trade.
 
 ## How to run it
 
 1. In MetaTrader 5: **File → Open Data Folder → MQL5 → Experts**. Put all three files in the same folder there.
 2. Open **MetaEditor**, open `BTH_W16_RajaBanks_EA.mq5`, press **Compile**.
-3. In the **Strategy Tester**: pick the EA, symbol **XAUUSD**, timeframe **M15**, model **Every tick based on real ticks**.
+3. In the **Strategy Tester**: pick the EA, symbol **XAUUSD**, timeframe **M15**, model **1 minute OHLC**.
 4. Change only **TEST VERSION** (1–5) and run.
 
 Want to change a rule without coding? Paste the video link at **[backtestthehype.com](https://backtestthehype.com)** and twist it your way.
